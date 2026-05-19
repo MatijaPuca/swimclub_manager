@@ -8,6 +8,13 @@
       "when": 1779163261386,
       "tag": "0000_cuddly_hex",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1779163989537,
+      "tag": "0001_sudden_lady_vermin",
+      "breakpoints": true
     }
   ]
 }
